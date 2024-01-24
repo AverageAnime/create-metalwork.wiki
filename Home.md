@@ -1,4 +1,5 @@
-![createmetalworklogo](https://github.com/AverageAnime/create-metalwork/assets/150550990/3c0fefe2-0768-40b1-baa7-5d95e58efe61)
+![createmetalworklogo](https://github.com/AverageAnime/create-metalwork/assets/150550990/aa815da5-ab74-4ad2-899c-3815b375ebf5)
+
 ### **About**
 
 Create: Metalwork [Fabric] is an add-on for [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric) that introduces new fluids and crushed ores that can be used to increase the number of ingots received per ore.
@@ -20,3 +21,5 @@ Create: Metalwork [Fabric] is an add-on for [Create](https://www.curseforge.com/
 * Various item textures are based on assets found in [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric).
 * Fluid textures are based on assets found in [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric).
 
+### **Preview With Mythic Metals**
+![metalpreview](https://github.com/AverageAnime/create-metalwork/assets/150550990/7abd39d6-6dc0-43f1-b293-c653559b0e48)
