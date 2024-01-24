@@ -4,7 +4,7 @@
 ### **About**
 Create: Metalwork [Fabric] is an add-on for [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric) that introduces new fluids and crushed ores that can be used to increase the number of ingots received per ore.
 
-[Example](https://github.com/AverageAnime/create-metalwork/wiki/Recipes)
+* [Example Recipes](https://github.com/AverageAnime/create-metalwork/wiki/Recipes)
 
 ### **Current Content**
 * New ways to craft ingots.
