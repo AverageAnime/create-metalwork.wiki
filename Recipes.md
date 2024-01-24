@@ -1,4 +1,4 @@
-# Stormyx
+# Example (Stormyx)
 
 ## Crushing
 
