@@ -1,6 +1,6 @@
 # Stormyx
 
-# Crushing
+## Crushing
 
 ![2024-01-23_19 18 07](https://github.com/AverageAnime/create-metalwork/assets/150550990/5f70a7dc-12df-4761-a9fe-480912f294ce)
 
@@ -18,13 +18,13 @@
 * Crushed Raw Stormyx, 75%
 * Experience Nugget, 75%
 
-# Mixing
+## Mixing
 
 ![2024-01-23_19 18 34](https://github.com/AverageAnime/create-metalwork/assets/150550990/e90ae1c1-bd57-49a3-9acf-8ecb5b02c4e9)
 
 * Each crushed ore can be melted into 222mB of molten fluid. 
 
-# Compacting
+## Compacting
 
 ![2024-01-23_19 18 42](https://github.com/AverageAnime/create-metalwork/assets/150550990/a01b2817-85b6-4048-a9ea-b2dc8197e2b5)
 
