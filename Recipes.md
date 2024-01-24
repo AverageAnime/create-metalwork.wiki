@@ -32,6 +32,6 @@
 
 ![2024-01-23_19 19 07](https://github.com/AverageAnime/create-metalwork/assets/150550990/b1e58807-d232-46fb-ae8b-9c6a7f7b0291)
 
-* Compact 9,000mB of molten fluid into an ingot.
+* Compact 111mB of molten fluid into an ingot.
 
 
