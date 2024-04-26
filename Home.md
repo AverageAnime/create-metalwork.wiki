@@ -28,3 +28,7 @@ Create: Metalwork [Fabric] is an add-on for [Create](https://www.curseforge.com/
 * Fluid code is from [Delightful Creators](https://www.curseforge.com/minecraft/mc-mods/delightful-creators-fabric) by [Flomik](https://www.curseforge.com/members/flomik).
 * Various item textures are based on assets found in [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric).
 * Fluid textures are based on assets found in [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric).
+
+### **My Other Mods**
+* [Create: Food](https://www.curseforge.com/minecraft/mc-mods/create-food-fabric)
+* [Stack Size Edit](https://www.curseforge.com/minecraft/mc-mods/stack-size-edit-fabric)
