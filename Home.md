@@ -6,7 +6,7 @@ Create: Metalwork [Fabric] is an add-on for [Create](https://www.curseforge.com/
 * [Example Recipes](https://github.com/AverageAnime/create-metalwork/wiki/Recipes)
 
 ### **Current Content**
-![metalbasepreview](https://github.com/AverageAnime/create-metalwork/assets/150550990/c8ea60ce-257a-438d-a330-de460ac15cd3)
+> ![metalbasepreview](https://github.com/AverageAnime/create-metalwork/assets/150550990/c8ea60ce-257a-438d-a330-de460ac15cd3)
 * New ways to craft ingots.
     * ~2x more ingots than vanilla smelting!
 * New molten versions of ores.
@@ -15,13 +15,13 @@ Create: Metalwork [Fabric] is an add-on for [Create](https://www.curseforge.com/
 ### **Supported Mod(s)**
 * [Ad Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra)
 
-![metaladastrapreview](https://github.com/AverageAnime/create-metalwork/assets/150550990/850c2e12-0717-472b-8854-2dc9d86b4ddb)
+> ![metaladastrapreview](https://github.com/AverageAnime/create-metalwork/assets/150550990/850c2e12-0717-472b-8854-2dc9d86b4ddb)
 * [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric)
 
-![metalcreatepreview](https://github.com/AverageAnime/create-metalwork/assets/150550990/adad12ce-7e48-478f-b6fd-3ceeb0fc2f85)
+> ![metalcreatepreview](https://github.com/AverageAnime/create-metalwork/assets/150550990/adad12ce-7e48-478f-b6fd-3ceeb0fc2f85)
 * [Mythic Metals](https://www.curseforge.com/minecraft/mc-mods/mythicmetals)
 
-![metalmythicmetalspreview](https://github.com/AverageAnime/create-metalwork/assets/150550990/c859d2ce-faf4-45e2-acf8-a94b9cd71142)
+> ![metalmythicmetalspreview](https://github.com/AverageAnime/create-metalwork/assets/150550990/c859d2ce-faf4-45e2-acf8-a94b9cd71142)
 * [Liquid Burner](https://www.curseforge.com/minecraft/mc-mods/liquid-burner)
 
 ### **Credits**
