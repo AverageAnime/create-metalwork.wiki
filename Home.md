@@ -6,11 +6,11 @@ Create: Metalwork [Fabric] is an add-on for [Create](https://www.curseforge.com/
 * [Example Recipes](https://github.com/AverageAnime/create-metalwork/wiki/Recipes)
 
 ### **Current Content**
-> ![metalbasepreview](https://github.com/AverageAnime/create-metalwork/assets/150550990/c8ea60ce-257a-438d-a330-de460ac15cd3)
 * New ways to craft ingots.
     * ~2x more ingots than vanilla smelting!
 * New molten versions of ores.
 * New crushed ores.
+> ![metalbasepreview](https://github.com/AverageAnime/create-metalwork/assets/150550990/c8ea60ce-257a-438d-a330-de460ac15cd3)
 
 ### **Supported Mod(s)**
 * [Ad Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra)
