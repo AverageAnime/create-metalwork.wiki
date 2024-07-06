@@ -1,4 +1,4 @@
-![createmetalworklogonew](https://github.com/AverageAnime/create-metalwork/assets/150550990/5832c160-95aa-468a-a546-7675f54b794b)
+![cmlogo](https://github.com/AverageAnime/create-metalwork/assets/150550990/135b9243-0675-4549-826e-5cc8e7791c73)
 
 ### **About**
 Create: Metalwork is an add-on for [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric) that introduces new fluids and crushed ores that can be used to increase the number of ingots received per ore.
