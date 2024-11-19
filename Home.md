@@ -3,32 +3,35 @@
 ### **About**
 Create: Metalwork is an add-on for [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric) that introduces new fluids and crushed ores that can be used to increase the number of ingots received per ore.
 
-* [Example Recipes](https://github.com/AverageAnime/create-metalwork/wiki/Recipes)
+* [Example Recipes](https://github.com/AverageAnime/create-metalwork/wiki/Recipes) 
 
 ### **Current Content**
 * New ways to craft ingots. Higher yields than vanilla smelting!
 * New molten versions of ores.
 * New crushed ores.
 
-### **Item Preview (1.0.8)**
+### **Item Preview (1.0.9)**
 Fabric:
 
 ![metalworkprevfabric](https://github.com/user-attachments/assets/537fb716-6505-44e5-8353-ca12748c4dd3)
 
 Forge:
 
-![metalworkprevforge](https://github.com/user-attachments/assets/bcdcd137-43b1-4589-8e49-32892f77dd32)
+![metalworkprevforgeitems](https://github.com/user-attachments/assets/979ca042-1442-4ac2-9a21-3b530fd9b598)
+![metalworkprevforgefluids](https://github.com/user-attachments/assets/b8ad233e-97b6-4878-82d7-f83779b14e1f)
 
 ### **Supported Mod(s)**
 * [Ad Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra) [Fabric/Forge]
-* [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend)[Fabric]
-* [Better Nether](https://www.curseforge.com/minecraft/mc-mods/betternether)[Fabric]
+* [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend) [Fabric]
+* [Better Nether](https://www.curseforge.com/minecraft/mc-mods/betternether) [Fabric]
 * [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric) [Fabric/Forge]
-* [Create: Creating Space](https://www.curseforge.com/minecraft/mc-mods/create-creating-space)[Forge]
+* [Create: Creating Space](https://www.curseforge.com/minecraft/mc-mods/create-creating-space) [Forge]
 * [Create: Big Cannons](https://www.curseforge.com/minecraft/mc-mods/create-big-cannons) [Fabric/Forge]
 * [Create: Dreams & Desires](https://www.curseforge.com/minecraft/mc-mods/create-dreams-desires) [Fabric/Forge]
-* [Create: Northstar](https://www.curseforge.com/minecraft/mc-mods/create-northstar)[Forge]
-* [Create: Simple Ore Doubling](https://www.curseforge.com/minecraft/mc-mods/create-simple-ore-doubling)[Fabric/Forge]
+* [Create: Metallurgy](https://www.curseforge.com/minecraft/mc-mods/create-metallurgy) [Forge]
+* [Create: Northstar](https://www.curseforge.com/minecraft/mc-mods/create-northstar) [Forge]
+* [Create: Simple Ore Doubling](https://www.curseforge.com/minecraft/mc-mods/create-simple-ore-doubling) [Fabric/Forge]
+* [Create: The Factory Must Grow](https://www.curseforge.com/minecraft/mc-mods/create-industry) [Forge]
 * [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere) [Fabric/Forge]
 * [Industrial Revolution](https://www.curseforge.com/minecraft/mc-mods/industrial-revolution) [Fabric]
 * [Mythic Metals](https://www.curseforge.com/minecraft/mc-mods/mythicmetals) [Fabric]
